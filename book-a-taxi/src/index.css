@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-cab-black text-cab-cream font-body antialiased overflow-x-hidden;
+  }
+  * { box-sizing: border-box; }
+}
+
+@layer components {
+  .nav-height { height: 72px; }
+  .pt-nav { padding-top: 72px; }
+}
+
+@layer utilities {
+  .opacity-0-start {
+    opacity: 0;
+  }
+}
